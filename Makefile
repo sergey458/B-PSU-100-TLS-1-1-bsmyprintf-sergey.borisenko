@@ -7,7 +7,9 @@
 
 NAME	=	libmy.a
 
-SRC	=	sources/sum_numbers.c
+SRC	=	sources/sum_numbers.c	\
+		sources/sum_strings_length.c	\
+		sources/disp_stdarg.c
 
 OBJ	=	$(SRC:.c=.o)
 
